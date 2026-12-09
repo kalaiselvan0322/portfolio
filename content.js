@@ -30,9 +30,16 @@ const portfolio = {
         url: ""
     },
     {
+      title: "SAP Dev Hub",
+      description: "A hub for SAP developers to collaborate, share knowledge, and access development resources.\
+      Any user can learn and reusue the existing solutions availblole in the hub.",
+      tags: ["SAP Fiori","SAP ABAP", "OData Services","RAP"],
+        url: ""
+    },
+    {
       title: "Table Conversion and Object Dependency finder",
       description: "Created a method that will identify Table changes needed conversion and \
-      table adjustment required or not. For any ",
+      table adjustment required or not.",
 
       tags: ["SAP Fiori"],
         url: ""
